@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIRVANA — UPSC, TGPSC &amp; APPSC Exam Prep</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --forest: #183F32;
+      --forest-dark: #102B22;
+      --cream: #F5F0E4;
+      --cream-soft: #FAF7F0;
+      --gold: #C49A45;
+      --gold-light: #F3D082;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--cream-soft);
+      color: #1F2933;
+      scroll-behavior: smooth;
+    }
+    .bg-forest { background-color: var(--forest); }
+    .bg-forest-dark { background-color: var(--forest-dark); }
+    .bg-cream { background-color: var(--cream); }
+    .text-forest { color: var(--forest); }
+    .text-gold { color: var(--gold); }
+    .border-gold { border-color: var(--gold); }
+    .nav-btn.active {
+      background-color: var(--gold);
+      color: var(--forest-dark);
+      font-weight: 700;
+    }
+    .exam-tab.active {
+      background-color: var(--forest);
+      color: #F5F0E4;
+      border-color: var(--forest);
+    }
+    .page-view { display: none; }
+    .page-view.active { display: block; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-forest text-[#F5F0E4] shadow-md border-b border-[#C49A45]/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none">
+        <svg class="w-9 h-9 flex-shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#102B22" stroke="#C49A45" stroke-width="2.5"/>
+          <circle cx="32" cy="24" r="9" fill="#F3D082"/>
+          <path d="M16 46 C22 39, 42 39, 48 46" stroke="#C49A45" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M22 42 C26 31, 38 31, 42 42" fill="#183F32" stroke="#F5F0E4" stroke-width="1.8"/>
+          <path d="M32 10 C22 14, 15 24, 17 34" stroke="#86EFAC" stroke-width="2" stroke-linecap="round"/>
+          <path d="M32 10 C42 14, 49 24, 47 34" stroke="#86EFAC" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="text-lg font-extrabold tracking-widest leading-none text-[#F5F0E4]">NIRVANA</div>
+          <div class="text-[10px] tracking-[0.18em] text-[#F3D082] font-semibold mt-0.5">LEARN • PREPARE • PRACTICE • EVOLVE</div>
+        </div>
+      </button>
+
+      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary navigation">
+        <button type="button" data-route="home" class="nav-btn active px-3.5 py-2 rounded-full text-sm transition">Home</button>
+        <button type="button" data-route="privacy" class="nav-btn px-3.5 py-2 rounded-full text-sm hover:bg-white/10 transition">Privacy Policy</button>
+        <button type="button" data-route="delete" class="nav-btn px-3.5 py-2 rounded-full text-sm hover:bg-white/10 transition">Account Deletion</button>
+        <button type="button" data-route="support" class="nav-btn px-3.5 py-2 rounded-full text-sm hover:bg-white/10 transition">Support</button>
+      </nav>
+
+      <button id="mobileMenuToggle" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-white/25 text-[#F5F0E4]">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-forest-dark px-4 pb-3 pt-1 border-t border-white/10 space-y-1.5">
+      <button type="button" data-route="home" class="nav-btn active block w-full text-left px-3.5 py-2 rounded-lg text-sm">Home</button>
+      <button type="button" data-route="privacy" class="nav-btn block w-full text-left px-3.5 py-2 rounded-lg text-sm">Privacy Policy</button>
+      <button type="button" data-route="delete" class="nav-btn block w-full text-left px-3.5 py-2 rounded-lg text-sm">Account Deletion</button>
+      <button type="button" data-route="support" class="nav-btn block w-full text-left px-3.5 py-2 rounded-lg text-sm">Support</button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1">
+
+    <!-- VIEW 1: HOME / LANDING PAGE -->
+    <section id="view-home" class="page-view active">
+      <!-- Hero -->
+      <div class="bg-gradient-to-br from-[#183F32] via-[#123328] to-[#0D241C] text-[#F5F0E4]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-7 space-y-5">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wide bg-[#C49A45]/20 text-[#F3D082] border border-[#C49A45]/50">
+              Android App • English • తెలుగు • Tanglish
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+              Calm, Focused Preparation for <span class="text-[#F3D082]">UPSC, TGPSC &amp; APPSC</span>
+            </h1>
+            <p class="text-base sm:text-lg text-[#E2ECE8] leading-relaxed max-w-2xl">
+              NIRVANA brings daily multi-source current affairs, structured study notes, real previous-year questions, syllabus tracking, and monthly PDF magazines into one distraction-free exam companion.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button type="button" id="heroPlayBtn" class="px-5 py-3 rounded-xl bg-[#C49A45] hover:bg-[#d6ac55] text-[#102B22] font-extrabold text-sm shadow-lg transition">
+                Coming Soon on Google Play
+              </button>
+              <button type="button" data-route="support" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-[#F5F0E4] font-semibold text-sm border border-white/25 transition">
+                Contact Support
+              </button>
+            </div>
+          </div>
+
+          <div class="md:col-span-5">
+            <div class="rounded-2xl bg-[#FAF7F0] text-[#1F2933] p-6 shadow-2xl border-2 border-[#C49A45]/60">
+              <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-forest">Inside NIRVANA</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[#183F32] text-[#F5F0E4]">com.nirvana.examprep</span>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="p-3.5 rounded-xl bg-[#EEF6F2] border border-[#183F32]/15">
+                  <div class="text-xl font-extrabold text-forest">3 Languages</div>
+                  <div class="text-xs text-slate-600 mt-0.5">English, తెలుగు &amp; Tanglish</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-[#FFFBEB] border border-[#C49A45]/30">
+                  <div class="text-xl font-extrabold text-[#92400E]">1,800+ PYQs</div>
+                  <div class="text-xs text-slate-600 mt-0.5">Timed Prelims &amp; Mains Drill</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-[#EFF6FF] border border-blue-200">
+                  <div class="text-xl font-extrabold text-blue-900">Daily CA</div>
+                  <div class="text-xs text-slate-600 mt-0.5">PIB, Hindu, Express, RBI &amp; State</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-[#FDF2F8] border border-pink-200">
+                  <div class="text-xl font-extrabold text-pink-900">PDF Magazines</div>
+                  <div class="text-xs text-slate-600 mt-0.5">EM &amp; TM Monthly Editions</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Exam Tracks Switcher -->
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-forest">Tailored Exam Tracks</h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">Switch between UPSC, TGPSC, and APPSC to preview how NIRVANA structures your daily preparation.</p>
+        </div>
+
+        <div class="flex justify-center gap-2.5 mb-7 flex-wrap">
+          <button type="button" data-exam="UPSC" class="exam-tab active px-5 py-2.5 rounded-full text-sm font-bold border-2 border-[#183F32]/30 transition">UPSC CSE</button>
+          <button type="button" data-exam="TGPSC" class="exam-tab px-5 py-2.5 rounded-full text-sm font-bold border-2 border-[#183F32]/30 bg-white text-forest transition">TGPSC Groups</button>
+          <button type="button" data-exam="APPSC" class="exam-tab px-5 py-2.5 rounded-full text-sm font-bold border-2 border-[#183F32]/30 bg-white text-forest transition">APPSC Group 1 &amp; 2</button>
+        </div>
+
+        <div id="examTrackPanel" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 grid md:grid-cols-3 gap-5">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- Core Features -->
+      <div class="bg-cream border-y border-[#C49A45]/25 py-14">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-forest text-center mb-9">Built for Serious Aspirants</h2>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-gold mb-2">01 • Current Affairs</div>
+              <h3 class="text-lg font-bold text-forest mb-2">Daily Multi-Source Editions</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Curated daily updates from PIB, The Hindu, Indian Express, RBI, Supreme Court, and official Telangana &amp; Andhra Pradesh state releases with trilingual toggles.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-gold mb-2">02 • Practice Arena</div>
+              <h3 class="text-lg font-bold text-forest mb-2">Prelims PYQs &amp; Mains Practice</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Subject-wise and year-wise objective drills with negative marking, instant explanations, and structured Mains answer writing with model frameworks.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-gold mb-2">03 • Study Library</div>
+              <h3 class="text-lg font-bold text-forest mb-2">Notes, Syllabus Tracker &amp; Magazines</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Track topic-by-topic syllabus completion, revise concise exam-ready study notes, and download print-ready monthly PDF magazines in English &amp; Telugu mediums.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: PRIVACY POLICY (Google Play Store Compliant) -->
+    <section id="view-privacy" class="page-view">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-10 space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-gold">Legal &amp; Data Safety</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-forest mt-1">Privacy Policy — NIRVANA</h1>
+            <p class="text-sm text-slate-500 mt-1">Effective Date: December 3, 2026 • App Package: <code class="bg-slate-100 px-1.5 py-0.5 rounded">com.nirvana.examprep</code></p>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+            <p><strong>NIRVANA</strong> ("we", "our", or "us") respects your privacy and is committed to protecting the personal data of aspirants preparing for UPSC, TGPSC, and APPSC examinations through our Android application.</p>
+
+            <h2 class="text-lg font-bold text-forest pt-2">1. Information We Collect</h2>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>Account Information:</strong> Email address and display name provided when you sign up or sign in to sync your progress.</li>
+              <li><strong>Study &amp; Practice Progress:</strong> Completed syllabus topics, saved bookmarks, quiz attempts, scores, and preferred exam/language settings stored securely via Supabase.</li>
+              <li><strong>Support Communications:</strong> Messages you voluntarily send to <a href="mailto:nirvanaexamprep@gmail.com" class="text-forest underline font-semibold">nirvanaexamprep@gmail.com</a>.</li>
+            </ul>
+
+            <h2 class="text-lg font-bold text-forest pt-2">2. How We Use Your Data</h2>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>To authenticate your account and sync bookmarks, test attempts, and syllabus progress across sessions.</li>
+              <li>To personalize exam tracks (UPSC, TGPSC, APPSC) and language preferences (English, Telugu, Tanglish).</li>
+              <li>To maintain app stability, fix bugs, and respond to user support requests.</li>
+            </ul>
+
+            <h2 class="text-lg font-bold text-forest pt-2">3. Data Sharing &amp; Third-Party Services</h2>
+            <p>We <strong>do not sell</strong> your personal information. We use trusted infrastructure providers strictly to operate the app: <strong>Supabase</strong> (authentication and cloud database with row-level security) and <strong>Google Play / Expo</strong> (app distribution and updates). All data in transit is encrypted via HTTPS/TLS.</p>
+
+            <h2 class="text-lg font-bold text-forest pt-2">4. Data Retention &amp; Account Deletion</h2>
+            <p>We retain your account and study progress only as long as your account remains active. You may request permanent deletion of your account and all associated data at any time via our <button type="button" data-route="delete" class="text-forest underline font-semibold">Account Deletion page</button> or by emailing <a href="mailto:nirvanaexamprep@gmail.com" class="text-forest underline font-semibold">nirvanaexamprep@gmail.com</a>.</p>
+
+            <h2 class="text-lg font-bold text-forest pt-2">5. Children's Privacy</h2>
+            <p>NIRVANA is designed for competitive exam aspirants (college graduates and adult learners) and does not knowingly collect personal information from children under 13.</p>
+
+            <h2 class="text-lg font-bold text-forest pt-2">6. Contact Us</h2>
+            <p>For privacy questions or data requests, email us at <a href="mailto:nirvanaexamprep@gmail.com" class="text-forest underline font-semibold">nirvanaexamprep@gmail.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: ACCOUNT & DATA DELETION (Google Play Store Compliant) -->
+    <section id="view-delete" class="page-view">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-10 space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-rose-700">Google Play Data Safety</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-forest mt-1">Account &amp; Data Deletion — NIRVANA</h1>
+            <p class="text-sm text-slate-500 mt-1">Request permanent deletion of your NIRVANA account (<code class="bg-slate-100 px-1.5 py-0.5 rounded">com.nirvana.examprep</code>) and associated data.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#FFFBEB] border border-[#C49A45]/40 text-sm text-slate-700 space-y-1.5">
+            <div class="font-bold text-[#92400E]">What Gets Permanently Deleted (within 7 days):</div>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>Your authentication profile and registered email address.</li>
+              <li>All saved bookmarks, syllabus tracker progress, and practice test history.</li>
+              <li>No personal study data is retained after deletion is completed.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-lg font-bold text-forest">How to Delete Your Account</h2>
+            <ol class="list-decimal pl-5 space-y-2 text-sm sm:text-base text-slate-700">
+              <li><strong>In-App:</strong> Open <em>NIRVANA → Profile → Privacy &amp; Data Deletion</em> and tap <em>Contact Support</em>.</li>
+              <li><strong>By Email:</strong> Send an email from your registered address to <a href="mailto:nirvanaexamprep@gmail.com?subject=NIRVANA%20Account%20Deletion%20Request" class="text-forest underline font-bold">nirvanaexamprep@gmail.com</a> with the subject <strong>"NIRVANA Account Deletion Request"</strong>.</li>
+            </ol>
+
+            <div class="pt-3 border-t border-slate-200">
+              <h3 class="text-base font-bold text-forest mb-3">Quick Deletion Email Helper</h3>
+              <form id="deleteForm" class="space-y-3">
+                <div>
+                  <label for="delEmail" class="block text-xs font-bold text-slate-600 mb-1">Your Registered Account Email</label>
+                  <input id="delEmail" type="email" required placeholder="aspirant@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-[#183F32]" />
+                </div>
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white font-bold text-sm transition">
+                  Prepare Deletion Request Email
+                </button>
+              </form>
+              <div id="deleteFeedback" class="hidden mt-3 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-sm text-emerald-900"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: SUPPORT -->
+    <section id="view-support" class="page-view">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-10 space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-gold">Help &amp; Feedback</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-forest mt-1">NIRVANA Support</h1>
+            <p class="text-sm text-slate-600 mt-1">Need help with Current Affairs editions, PDF magazines, study notes, or your account? Reach out directly.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-xl bg-[#FAF7F0] border border-[#C49A45]/35">
+              <div class="text-xs font-bold uppercase text-slate-500">Official Support Email</div>
+              <div class="text-base font-extrabold text-forest mt-1 break-all">nirvanaexamprep@gmail.com</div>
+              <div class="flex gap-2 mt-3">
+                <a href="mailto:nirvanaexamprep@gmail.com" class="px-3.5 py-1.5 rounded-lg bg-forest text-[#F5F0E4] text-xs font-bold">Send Email</a>
+                <button id="copyEmailBtn" type="button" class="px-3.5 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-bold hover:bg-slate-50">Copy Email</button>
+              </div>
+              <div id="copyMsg" class="text-xs text-emerald-700 font-semibold mt-2 hidden">Copied nirvanaexamprep@gmail.com!</div>
+            </div>
+
+            <div class="p-5 rounded-xl bg-[#FAF7F0] border border-slate-200">
+              <div class="text-xs font-bold uppercase text-slate-500">Response Window</div>
+              <div class="text-base font-extrabold text-forest mt-1">Within 24–48 Hours</div>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">Include your exam track (UPSC / TGPSC / APPSC) and app screen name when reporting an issue or suggesting a feature.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Banner -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-forest text-[#F5F0E4] border border-[#C49A45] px-4 py-3 rounded-xl shadow-xl text-sm font-semibold max-w-xs"></div>
+
+  <!-- Footer -->
+  <footer class="bg-forest-dark text-[#D7E3DF] border-t border-[#C49A45]/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <span class="font-extrabold tracking-widest text-[#F3D082]">NIRVANA</span>
+        <span class="mx-2 opacity-50">•</span>
+        <span>UPSC, TGPSC &amp; APPSC Exam Companion</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <button type="button" data-route="privacy" class="hover:text-[#F3D082] underline">Privacy Policy</button>
+        <button type="button" data-route="delete" class="hover:text-[#F3D082] underline">Account Deletion</button>
+        <a href="mailto:nirvanaexamprep@gmail.com" class="hover:text-[#F3D082]">nirvanaexamprep@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const EXAM_DATA = {
+        UPSC: [
+          { tag: 'Prelims & Mains', title: 'GS-I to GS-IV + CSAT', desc: 'Daily PIB, Indian Express & The Hindu analysis linked directly to UPSC GS papers with conceptual Prelims traps.' },
+          { tag: 'PYQ Arena', title: 'Real UPSC PYQ Drills', desc: 'Practice subject-wise and year-wise UPSC Prelims MCQs plus structured Mains answer writing.' },
+          { tag: 'Syllabus Tracker', title: 'Unified Paper Tracker', desc: 'Track Prelims GS-I, CSAT, Mains GS-I to GS-IV, and Anthropology optional milestones cleanly.' }
+        ],
+        TGPSC: [
+          { tag: 'Telangana Special', title: 'Group 1, 2, 3, 4 & TSLPRB', desc: 'Dedicated Telangana governance, welfare schemes, irrigation, and state-economy updates in English, Telugu & Tanglish.' },
+          { tag: 'Monthly Magazines', title: 'EM & TM PDF Editions', desc: 'Print-ready vibrant monthly magazines with visual infographics, What-to-Study vs. Skip boxes, and state MCQs.' },
+          { tag: 'Revision Toolkit', title: 'Quick State Atlas & One-Liners', desc: 'Rapid last-mile Telangana geography, heritage, and policy revision cards.' }
+        ],
+        APPSC: [
+          { tag: 'Separated Paths', title: 'Group-1 & Group-2 Focused', desc: 'Clear separation between Group-1 Descriptive Mains and Group-2 Objective Mains (Papers I & II).' },
+          { tag: 'Andhra Pradesh Core', title: 'State Economy & Schemes', desc: 'Focused coverage on Polavaram, Amaravati Economic Region, AP coastal ecology, and state welfare synergy.' },
+          { tag: 'Exam-Ready Drills', title: 'Actual PYQs + Practice Sets', desc: 'Benchmark with real APPSC Prelims & Mains PYQs alongside balanced practice sets and model answers.' }
+        ]
+      };
+
+      const routes = ['home', 'privacy', 'delete', 'support'];
+
+      function showRoute(route) {
+        const target = routes.includes(route) ? route : 'home';
+        routes.forEach((r) => {
+          const el = document.getElementById('view-' + r);
+          if (el) el.classList.toggle('active', r === target);
+        });
+        document.querySelectorAll('[data-route]').forEach((btn) => {
+          if (btn.classList.contains('nav-btn')) {
+            btn.classList.toggle('active', btn.getAttribute('data-route') === target);
+          }
+        });
+        const menu = document.getElementById('mobileMenu');
+        if (menu) menu.classList.add('hidden');
+        try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {}
+      }
+
+      function renderExamTrack(exam) {
+        const panel = document.getElementById('examTrackPanel');
+        if (!panel) return;
+        const items = EXAM_DATA[exam] || EXAM_DATA.UPSC;
+        panel.innerHTML = items.map((item) => (
+          '<div class="p-5 rounded-xl bg-[#FAF7F0] border border-[#183F32]/15">' +
+          '<div class="text-xs font-extrabold uppercase tracking-wider text-[#C49A45] mb-1.5">' + item.tag + '</div>' +
+          '<h3 class="text-base font-extrabold text-[#183F32] mb-1.5">' + item.title + '</h3>' +
+          '<p class="text-sm text-slate-600 leading-relaxed">' + item.desc + '</p>' +
+          '</div>'
+        )).join('');
+        document.querySelectorAll('.exam-tab').forEach((tab) => {
+          const isAct = tab.getAttribute('data-exam') === exam;
+          tab.classList.toggle('active', isAct);
+          if (!isAct) {
+            tab.classList.add('bg-white', 'text-forest');
+          } else {
+            tab.classList.remove('bg-white', 'text-forest');
+          }
+        });
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.add('hidden'), 3200);
+      }
+
+      document.querySelectorAll('[data-route]').forEach((el) => {
+        el.addEventListener('click', () => showRoute(el.getAttribute('data-route')));
+      });
+
+      const brandBtn = document.getElementById('brandHomeBtn');
+      if (brandBtn) brandBtn.addEventListener('click', () => showRoute('home'));
+
+      const menuToggle = document.getElementById('mobileMenuToggle');
+      if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+          const m = document.getElementById('mobileMenu');
+          if (m) m.classList.toggle('hidden');
+        });
+      }
+
+      document.querySelectorAll('.exam-tab').forEach((tab) => {
+        tab.addEventListener('click', () => renderExamTrack(tab.getAttribute('data-exam')));
+      });
+
+      const playBtn = document.getElementById('heroPlayBtn');
+      if (playBtn) {
+        playBtn.addEventListener('click', () => {
+          showToast('NIRVANA for Android is preparing for Google Play launch!');
+        });
+      }
+
+      const copyBtn = document.getElementById('copyEmailBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const email = 'nirvanaexamprep@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).catch(() => {});
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = email;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+          const msg = document.getElementById('copyMsg');
+          if (msg) msg.classList.remove('hidden');
+          showToast('Copied nirvanaexamprep@gmail.com');
+        });
+      }
+
+      const delForm = document.getElementById('deleteForm');
+      if (delForm) {
+        delForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const inp = document.getElementById('delEmail');
+          const fb = document.getElementById('deleteFeedback');
+          const val = inp ? inp.value.trim() : '';
+          if (!val || !fb) return;
+          const mailto = 'mailto:nirvanaexamprep@gmail.com?subject=' +
+            encodeURIComponent('NIRVANA Account Deletion Request') +
+            '&body=' + encodeURIComponent('Please permanently delete my NIRVANA account and all associated data for email: ' + val);
+          fb.innerHTML = 'Ready! Click to send your verified deletion email from <strong>' + val.replace(/</g, '&lt;') + '</strong>: <a class="underline font-bold" href="' + mailto + '">Open Mail App</a>';
+          fb.classList.remove('hidden');
+        });
+      }
+
+      renderExamTrack('UPSC');
+      const hash = (window.location.hash || '').replace('#/', '').replace('#', '');
+      if (routes.includes(hash)) showRoute(hash);
+    })();
+  </script>
+</body>
+</html>
