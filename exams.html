@@ -81,49 +81,157 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <header class="sticky top-0 z-50 bg-[#183F32] border-b border-[#C49A45]/25 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
-      <a href="/" class="flex items-center gap-3 shrink-0 group">
-        <img src="assets/nirvana-logo.jpg" alt="NIRVANA Logo" class="w-10 h-10 rounded-xl object-cover ring-1 ring-[#E8C46A]/45 shadow-sm group-hover:scale-105 transition-transform" />
-        <div class="leading-tight">
-          <div class="font-display text-[19px] font-semibold tracking-tight text-[#FAF7F0]">NIRVANA</div>
-          <div class="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#E8C46A]/90">Exam Prep</div>
-        </div>
-      </a>
+  <!-- Official Top Notification Bar -->
+  <div id="nirvanaNotifBar" class="bg-gradient-to-r from-[#0B2019] via-[#173B47] to-[#0B2019] text-[#FAF7F0] border-b border-[#C49A45]/30 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#E8C46A] text-[#0E2920] text-[10px] font-extrabold uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#0E2920] animate-pulse"></span>
+          Live
+        </span>
+        <p class="truncate text-[#FAF7F0]/90 font-medium">
+          Free 9-Exam PYQ Practice Arena &amp; 137+ Trilingual Study Notes are now open on web.
+        </p>
+        <a href="practice.html" class="hidden sm:inline-flex shrink-0 items-center gap-1 text-[#E8C46A] font-extrabold hover:underline underline-offset-4">
+          Try Free Quiz →
+        </a>
+      </div>
+      <button id="dismissNotifBar" type="button" aria-label="Dismiss announcement" class="shrink-0 w-6 h-6 rounded-full hover:bg-white/10 text-[#FAF7F0]/70 hover:text-white flex items-center justify-center transition-colors">×</button>
+    </div>
+  </div>
 
-      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary Navigation">
-        <a href="exams.html" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 nav-pill-active">Exams</a>
-        <a href="practice.html" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/85 hover:text-[#E8C46A] hover:bg-white/5 border border-transparent">Practice</a>
-        <a href="notes.html" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/85 hover:text-[#E8C46A] hover:bg-white/5 border border-transparent">Notes</a>
-        <a href="current-affairs.html" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/85 hover:text-[#E8C46A] hover:bg-white/5 border border-transparent">Daily CA</a>
-        <a href="discover.html" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/85 hover:text-[#E8C46A] hover:bg-white/5 border border-transparent">Discover</a>
-        <a href="/#founder" class="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/85 hover:text-[#E8C46A] hover:bg-white/5 border border-transparent">Founder</a>
+  <!-- Official Sticky Header with 3-Lines Drawer & Notification Bell -->
+  <header class="sticky top-0 z-50 bg-[#183F32] border-b border-[#C49A45]/30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 shrink-0">
+        <button id="drawerOpenBtn" type="button" aria-label="Open Navigation Menu"
+                class="p-2.5 rounded-xl bg-white/8 hover:bg-white/15 border border-[#E8C46A]/30 text-[#FAF7F0] transition-colors flex flex-col justify-center gap-1.5 w-10 h-10">
+          <span class="block w-5 h-0.5 bg-[#E8C46A] rounded-full"></span>
+          <span class="block w-5 h-0.5 bg-[#FAF7F0] rounded-full"></span>
+          <span class="block w-3.5 h-0.5 bg-[#E8C46A] rounded-full"></span>
+        </button>
+
+        <a href="/" class="flex items-center gap-2.5 group">
+          <img src="assets/nirvana-logo.jpg" alt="NIRVANA Logo" class="w-10 h-10 rounded-xl object-cover ring-1 ring-[#E8C46A]/50 shadow-sm group-hover:scale-105 transition-transform" />
+          <div class="leading-tight">
+            <div class="font-display text-[19px] font-semibold tracking-tight text-[#FAF7F0]">NIRVANA</div>
+            <div class="text-[10px] font-semibold tracking-[0.2em] uppercase text-[#E8C46A]/95">Exam Prep</div>
+          </div>
+        </a>
+      </div>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+        <a href="/" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/88 hover:text-[#E8C46A] hover:bg-white/8 border border-transparent">Home</a>
+        <a href="exams.html" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 bg-white/15 text-[#E8C46A] border border-[#E8C46A]/35">Exams</a>
+        <a href="practice.html" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/88 hover:text-[#E8C46A] hover:bg-white/8 border border-transparent">Practice</a>
+        <a href="notes.html" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/88 hover:text-[#E8C46A] hover:bg-white/8 border border-transparent">Notes</a>
+        <a href="current-affairs.html" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/88 hover:text-[#E8C46A] hover:bg-white/8 border border-transparent">Daily CA</a>
+        <a href="discover.html" class="px-3 py-2 rounded-full text-[13px] font-semibold transition-all duration-200 text-[#FAF7F0]/88 hover:text-[#E8C46A] hover:bg-white/8 border border-transparent">Discover</a>
       </nav>
 
-      <div class="hidden md:flex items-center gap-3 shrink-0">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <!-- Official Notification Bell -->
+        <div class="relative">
+          <button id="notifBellBtn" type="button" aria-label="Official Updates"
+                  class="relative w-10 h-10 rounded-xl bg-white/8 hover:bg-white/15 border border-white/15 text-[#FAF7F0] flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0 1 18 14.2V11a6 6 0 1 0-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 1 1-6 0h6Z"/></svg>
+            <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-[#E8C46A] ring-2 ring-[#183F32]"></span>
+          </button>
+
+          <div id="notifPanel" class="hidden absolute right-0 mt-2.5 w-80 sm:w-96 rounded-3xl bg-[#FAF7F0] text-[#14261F] shadow-2xl border border-[#C49A45]/40 overflow-hidden z-50">
+            <div class="bg-[#0E2920] text-[#FAF7F0] px-5 py-3.5 flex items-center justify-between">
+              <div class="text-xs font-extrabold uppercase tracking-[0.16em] text-[#E8C46A]">Official Updates</div>
+              <span class="text-[10px] text-[#FAF7F0]/65">NIRVANA Feed</span>
+            </div>
+            <div class="divide-y divide-[#183F32]/10 text-xs">
+              <a href="practice.html" class="block px-5 py-3.5 hover:bg-[#F3EDE0] transition-colors">
+                <div class="font-extrabold text-[#183F32]">Free 9-Exam PYQ Practice Arena Live</div>
+                <div class="text-[#4F615A] mt-0.5">Attempt timed Official PYQs with real negative marking across all 9 exams.</div>
+              </a>
+              <a href="notes.html" class="block px-5 py-3.5 hover:bg-[#F3EDE0] transition-colors">
+                <div class="font-extrabold text-[#183F32]">137 Study Notes Chapters + 26 Free Samples</div>
+                <div class="text-[#4F615A] mt-0.5">Browse 26 subjects in English, తెలుగు &amp; Tenglish with zero wait.</div>
+              </a>
+              <a href="current-affairs.html" class="block px-5 py-3.5 hover:bg-[#F3EDE0] transition-colors">
+                <div class="font-extrabold text-[#183F32]">Daily Current Affairs (8+8 Topics Daily)</div>
+                <div class="text-[#4F615A] mt-0.5">Updated every morning &amp; evening from reliable national and state sources.</div>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer" class="block px-5 py-3.5 bg-[#F3EDE0]/70 hover:bg-[#F3EDE0] transition-colors">
+                <div class="font-extrabold text-[#173B47]">NIRVANA Android App — Early Access →</div>
+                <div class="text-[#4F615A] mt-0.5">Unlock 42,000+ Official PYQs &amp; MCQs, PYQ Maps, and Monthly Magazines.</div>
+              </a>
+            </div>
+          </div>
+        </div>
+
         <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#E8C46A] to-[#C49A45] text-[#0E2920] text-[13px] font-extrabold tracking-tight shadow-gold hover:brightness-105 active:scale-[0.98] transition-all">
+           class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#E8C46A] to-[#C49A45] text-[#0E2920] text-[13px] font-extrabold tracking-tight shadow-gold hover:brightness-105 transition-all">
           <span>Download App</span>
           <span aria-hidden="true">→</span>
         </a>
       </div>
-
-      <button id="menuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl border border-white/20 text-[#FAF7F0] hover:bg-white/10 transition-colors">
-        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      </button>
-    </div>
-
-    <div id="mobileMenu" class="hidden md:hidden bg-[#0E2920] px-4 pb-5 pt-2 border-t border-white/10 space-y-1 text-sm">
-      <a href="/" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">Home</a>
-      <a href="exams.html" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">9-Exam Hub</a>
-      <a href="practice.html" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">Free PYQ Practice</a>
-      <a href="notes.html" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">Study Notes Library</a>
-      <a href="current-affairs.html" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">Daily Current Affairs</a>
-      <a href="discover.html" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">Daily Discover</a>
-      <a href="/#founder" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium">The Founder</a>
-      <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer" class="block text-center mt-3 px-4 py-3 rounded-full bg-gradient-to-b from-[#E8C46A] to-[#C49A45] text-[#0E2920] text-xs font-extrabold tracking-wide shadow-gold">Download NIRVANA App →</a>
     </div>
   </header>
+
+  <!-- Official 3-Lines Slide-Out Navigation Drawer -->
+  <div id="nirvanaDrawerBackdrop" class="hidden fixed inset-0 z-[60] bg-[#0A1E17]/70 backdrop-blur-sm"></div>
+  <aside id="nirvanaDrawer" aria-label="Full Site Navigation"
+         class="fixed top-0 left-0 z-[70] h-full w-80 max-w-[86vw] bg-[#0E2920] text-[#FAF7F0] border-r border-[#C49A45]/30 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="px-5 py-5 border-b border-white/10 flex items-center justify-between gap-3">
+      <a href="/" class="flex items-center gap-3">
+        <img src="assets/nirvana-logo.jpg" alt="NIRVANA" class="w-10 h-10 rounded-xl object-cover ring-1 ring-[#E8C46A]/50" />
+        <div>
+          <div class="font-display text-lg font-semibold leading-none">NIRVANA</div>
+          <div class="text-[10px] tracking-[0.2em] uppercase text-[#E8C46A] mt-1">Official Portal</div>
+        </div>
+      </a>
+      <button id="drawerCloseBtn" type="button" aria-label="Close Navigation Menu" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-[#FAF7F0] flex items-center justify-center text-lg">×</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-4 py-5 space-y-1.5 text-sm">
+      <div class="px-4 pb-1 text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#E8C46A]/80">Main Portals</div>
+      <a href="/" class="flex items-center justify-between px-4 py-3 rounded-2xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium transition-colors"><span>Home</span><span class="text-xs opacity-60">→</span></a>
+      <a href="exams.html" class="flex items-center justify-between px-4 py-3 rounded-2xl bg-[#183F32] text-[#E8C46A] font-bold border border-[#E8C46A]/30"><span>9-Exam Hub</span><span class="text-xs opacity-60">→</span></a>
+      <a href="practice.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium transition-colors"><span>Free PYQ Practice Arena</span><span class="text-xs opacity-60">→</span></a>
+      <a href="notes.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium transition-colors"><span>Study Notes Library</span><span class="text-xs opacity-60">→</span></a>
+      <a href="current-affairs.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium transition-colors"><span>Daily Current Affairs</span><span class="text-xs opacity-60">→</span></a>
+      <a href="discover.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-[#FAF7F0]/90 hover:bg-white/10 font-medium transition-colors"><span>Daily Discover</span><span class="text-xs opacity-60">→</span></a>
+
+      <div class="pt-4 px-4 pb-1 text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#E8C46A]/80">About &amp; Legal</div>
+      <a href="/#founder" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/80 hover:bg-white/10 text-xs font-semibold">The Founder (R Gopal Nayak)</a>
+      <a href="/#faq" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/80 hover:bg-white/10 text-xs font-semibold">Official FAQs</a>
+      <a href="/#support" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/80 hover:bg-white/10 text-xs font-semibold">Support &amp; Contact</a>
+      <a href="/#privacy" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/80 hover:bg-white/10 text-xs font-semibold">Privacy Policy</a>
+      <a href="/#delete" class="block px-4 py-2.5 rounded-xl text-[#FAF7F0]/80 hover:bg-white/10 text-xs font-semibold">Delete Account</a>
+    </div>
+
+    <div class="p-4 border-t border-white/10 bg-[#0A1E17]/70">
+      <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer"
+         class="block text-center w-full py-3 rounded-full bg-gradient-to-b from-[#E8C46A] to-[#C49A45] text-[#0E2920] text-xs font-extrabold shadow-gold">
+        Download NIRVANA App →
+      </a>
+    </div>
+  </aside>
+  <!-- Official Back & Breadcrumb Utility Strip -->
+  <div class="bg-[#F3EDE0] border-b border-[#183F32]/12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <button type="button" onclick="if (window.history.length > 1 && document.referrer && document.referrer.indexOf(location.host) !== -1) { window.history.back(); } else { window.location.href = '/'; }"
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#E8C46A] text-[#0E2920] text-xs font-extrabold shadow-sm hover:brightness-105 active:scale-[0.98] transition-all shrink-0">
+          <span aria-hidden="true">←</span>
+          <span>Back</span>
+        </button>
+        <a href="/" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-[#183F32]/15 text-[#183F32] text-xs font-bold hover:border-[#C49A45] transition-colors shrink-0">
+          <span>Home</span>
+        </a>
+        <span class="text-[#4F615A]/50 text-xs hidden sm:inline">/</span>
+        <span class="text-xs font-semibold text-[#183F32] truncate hidden sm:inline">9-Exam Hub</span>
+      </div>
+      <a href="practice.html" class="text-[11px] font-extrabold text-[#173B47] hover:text-[#C49A45] transition-colors whitespace-nowrap">
+        Free PYQ Quiz →
+      </a>
+    </div>
+  </div>
 
   <section class="relative overflow-hidden bg-gradient-to-br from-[#0E2920] via-[#183F32] to-[#0E2920] text-[#FAF7F0] hero-grid border-b border-[#C49A45]/25">
     <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#C49A45]/10 blur-3xl pointer-events-none"></div>
@@ -486,5 +594,61 @@
       renderMatrix();
     })();
   </script>
+
+  <script>
+    (function () {
+      const bar = document.getElementById('nirvanaNotifBar');
+      const dismissBtn = document.getElementById('dismissNotifBar');
+      if (bar && sessionStorage.getItem('nirvana_notif_dismissed') === '1') {
+        bar.classList.add('hidden');
+      }
+      if (dismissBtn && bar) {
+        dismissBtn.addEventListener('click', () => {
+          bar.classList.add('hidden');
+          try { sessionStorage.setItem('nirvana_notif_dismissed', '1'); } catch (e) {}
+        });
+      }
+
+      const drawer = document.getElementById('nirvanaDrawer');
+      const backdrop = document.getElementById('nirvanaDrawerBackdrop');
+      const openBtn = document.getElementById('drawerOpenBtn');
+      const closeBtn = document.getElementById('drawerCloseBtn');
+      function openDrawer() {
+        if (!drawer || !backdrop) return;
+        backdrop.classList.remove('hidden');
+        drawer.classList.remove('-translate-x-full');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeDrawer() {
+        if (!drawer || !backdrop) return;
+        backdrop.classList.add('hidden');
+        drawer.classList.add('-translate-x-full');
+        document.body.style.overflow = '';
+      }
+      if (openBtn) openBtn.addEventListener('click', openDrawer);
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+      if (drawer) drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeDrawer));
+
+      const bell = document.getElementById('notifBellBtn');
+      const panel = document.getElementById('notifPanel');
+      if (bell && panel) {
+        bell.addEventListener('click', (e) => {
+          e.stopPropagation();
+          panel.classList.toggle('hidden');
+        });
+        document.addEventListener('click', (e) => {
+          if (!panel.contains(e.target) && e.target !== bell) panel.classList.add('hidden');
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDrawer();
+          if (panel) panel.classList.add('hidden');
+        }
+      });
+    })();
+  </script>
+
 </body>
 </html>
