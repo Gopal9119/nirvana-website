@@ -10,6 +10,8 @@
   <meta property="og:description" content="42,000+ PYQs &amp; MCQs, 16 Daily Current Affairs topics, Daily Discover, Study Notes &amp; Monthly PDF Magazines in one distraction-free Android app." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nirvana-examprep.vercel.app" />
+  <meta property="og:image" content="https://nirvana-examprep.vercel.app/assets/nirvana-logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/nirvana-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -68,17 +70,10 @@
 <body class="min-h-screen flex flex-col">
 
   <!-- Sticky Navigation -->
-  <header class="sticky top-0 z-50 bg-forest/95 backdrop-blur text-[#F5F0E4] shadow-md border-b border-[#C49A45]/40">
+  <header class="sticky top-0 z-50 bg-[#183F32] text-[#F5F0E4] shadow-md border-b border-[#C49A45]/40">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
       <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none">
-        <svg class="w-10 h-10 flex-shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <circle cx="32" cy="32" r="30" fill="#102B22" stroke="#C49A45" stroke-width="2.5"/>
-          <circle cx="32" cy="24" r="9" fill="#F3D082"/>
-          <path d="M16 46 C22 39, 42 39, 48 46" stroke="#C49A45" stroke-width="2.8" stroke-linecap="round"/>
-          <path d="M22 42 C26 31, 38 31, 42 42" fill="#183F32" stroke="#F5F0E4" stroke-width="1.8"/>
-          <path d="M32 10 C22 14, 15 24, 17 34" stroke="#86EFAC" stroke-width="2" stroke-linecap="round"/>
-          <path d="M32 10 C42 14, 49 24, 47 34" stroke="#86EFAC" stroke-width="2" stroke-linecap="round"/>
-        </svg>
+        <img src="assets/nirvana-logo.jpg" alt="NIRVANA Logo" class="w-10 h-10 rounded-xl flex-shrink-0 object-cover border border-[#C49A45]/70 shadow-sm" />
         <div>
           <div class="text-lg font-extrabold tracking-widest leading-none text-[#F5F0E4]">NIRVANA</div>
           <div class="text-[10px] tracking-[0.18em] text-[#F3D082] font-semibold mt-0.5">LEARN • PREPARE • PRACTICE • EVOLVE</div>
@@ -284,6 +279,54 @@
             <div class="text-xs font-extrabold uppercase tracking-wider text-gold mb-2">06 • Zero-Noise Design</div>
             <h3 class="text-lg font-bold text-forest mb-2">Fast, Ad-Free &amp; Distraction-Free</h3>
             <p class="text-sm text-slate-600 leading-relaxed">Instant local caching across all 9 exams, unified syllabus tracking, saved bookmarks, and zero pop-up ads or coaching watermarks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Meet Your NIRVANA Study Companions -->
+      <div class="bg-cream border-t border-[#C49A45]/30 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-gold">Your Daily Prep Crew</span>
+            <h2 class="font-serif-brand text-2xl sm:text-3xl font-bold text-forest mt-2">Meet the NIRVANA Companions</h2>
+            <p class="text-slate-600 mt-2.5 text-sm sm:text-base">
+              Designed to make long exam cycles feel calmer, clearer, and more consistent every single day.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-[#183F32]/15 shadow-sm p-6 text-center flex flex-col items-center hover:border-[#C49A45]/60 transition">
+              <div class="w-40 h-40 rounded-2xl bg-[#FAF7F0] border border-[#C49A45]/25 flex items-center justify-center p-2 mb-4">
+                <img src="assets/pengo.png" alt="Pengo — Daily Current Affairs and Discover Guide" class="w-36 h-36 object-contain" loading="lazy" />
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#EEF6F2] text-forest">Daily CA &amp; Discover</span>
+              <h3 class="text-xl font-extrabold text-forest mt-3">Pengo</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Brings your 16 daily Current Affairs topics and visual Daily Discover explainers so you never miss what matters for Prelims or Mains.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-[#183F32]/15 shadow-sm p-6 text-center flex flex-col items-center hover:border-[#C49A45]/60 transition">
+              <div class="w-40 h-40 rounded-2xl bg-[#FAF7F0] border border-[#C49A45]/25 flex items-center justify-center p-2 mb-4">
+                <img src="assets/tiku.png" alt="Tiku — Trilingual and Smart Revision Buddy" class="w-36 h-36 object-contain" loading="lazy" />
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#FFFBEB] text-[#92400E]">Trilingual Engine</span>
+              <h3 class="text-xl font-extrabold text-forest mt-3">Tiku</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Powers instant 0ms switching across English, తెలుగు, and Tenglish with 4-option concept explanations and Study Note PYQ Maps.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-[#183F32]/15 shadow-sm p-6 text-center flex flex-col items-center hover:border-[#C49A45]/60 transition">
+              <div class="w-40 h-40 rounded-2xl bg-[#FAF7F0] border border-[#C49A45]/25 flex items-center justify-center p-2 mb-4">
+                <img src="assets/abhi.png" alt="Abhi — Focused Competitive Exam Aspirant" class="w-36 h-36 object-contain" loading="lazy" />
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#EFF6FF] text-blue-900">9-Exam Practice Arena</span>
+              <h3 class="text-xl font-extrabold text-forest mt-3">Abhi</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Stays calm and disciplined across 42,000+ Official PYQs &amp; MCQs, timed mocks, and syllabus milestones — completely ad-free.
+              </p>
+            </div>
           </div>
         </div>
       </div>
