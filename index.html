@@ -15,14 +15,36 @@
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://nirvana-examprep.vercel.app/#organization",
       "name": "NIRVANA Exam Prep",
       "alternateName": "NIRVANA",
       "url": "https://nirvana-examprep.vercel.app/",
       "logo": "https://nirvana-examprep.vercel.app/assets/nirvana-logo.jpg",
-      "email": "nirvanaexamprep@gmail.com"
+      "email": "nirvanaexamprep@gmail.com",
+      "founder": {
+        "@id": "https://nirvana-examprep.vercel.app/#founder"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://nirvana-examprep.vercel.app/#founder",
+      "name": "R Gopal Nayak",
+      "jobTitle": "Founder & CEO",
+      "url": "https://nirvana-examprep.vercel.app/#founder",
+      "worksFor": {
+        "@id": "https://nirvana-examprep.vercel.app/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hyderabad",
+        "addressRegion": "Telangana",
+        "addressCountry": "IN"
+      },
+      "description": "Competitive-exam aspirant and Founder & CEO of NIRVANA Exam Prep, working to make structured, affordable, multilingual exam preparation accessible across India."
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://nirvana-examprep.vercel.app/#app",
       "name": "NIRVANA — Competitive Exam Prep",
       "operatingSystem": "ANDROID",
       "applicationCategory": "EducationalApplication",
@@ -33,12 +55,52 @@
       "url": "https://nirvana-examprep.vercel.app/",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.nirvana.examprep",
       "image": "https://nirvana-examprep.vercel.app/assets/nirvana-logo.jpg",
-      "description": "42,000+ Official PYQs & MCQs, 16 Daily Current Affairs topics, Daily Discover, 137+ Study Notes with PYQ Maps, and Monthly PDF Magazines for UPSC, TGPSC, APPSC, SSC, RRB, TG Police, AP Police, Banking & TET/DSC in English, Telugu & Tenglish.",
+      "publisher": {
+        "@id": "https://nirvana-examprep.vercel.app/#organization"
+      },
+      "description": "Official PYQs, exam-oriented MCQs, Daily Current Affairs, Daily Discover, structured Study Notes with PYQ Maps, and Monthly PDF Magazines for 9 competitive exams in English, Telugu & Tenglish.",
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "INR"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which competitive exams does NIRVANA cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NIRVANA currently covers 9 exam tracks: UPSC CSE, TGPSC Groups, APPSC Group 1 & 2, SSC, RRB, TG Police, AP Police, Banking, and TET/DSC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages are supported on NIRVANA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NIRVANA currently supports English, Telugu, and Tenglish across Current Affairs, Daily Discover, Study Notes, and the Practice Arena, with Hindi planned for future expansion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What study features are included in the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app includes Official Previous Year Questions (PYQs), exam-oriented MCQs with 4-option explanations, daily Current Affairs from reliable national and state sources, Daily Discover concept cards, structured Study Notes with PYQ Maps, and Monthly PDF Magazines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I access NIRVANA on Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NIRVANA (com.nirvana.examprep) is currently available via Google Play Early Access for Android. You can open the Google Play link on this website or email nirvanaexamprep@gmail.com for support."
+          }
+        }
+      ]
     }
   ]
 }
@@ -364,6 +426,109 @@
                 Stays calm and disciplined across 42,000+ Official PYQs &amp; MCQs, timed mocks, and syllabus milestones — completely ad-free.
               </p>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- The Founder Behind NIRVANA -->
+      <div id="founder" class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+        <div class="bg-white rounded-2xl border border-[#183F32]/15 shadow-sm p-6 sm:p-10">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5 pb-6 border-b border-slate-200">
+            <div class="w-16 h-16 rounded-full bg-[#183F32] border-2 border-[#C49A45] flex items-center justify-center flex-shrink-0 shadow-sm" aria-hidden="true">
+              <span class="font-serif-brand text-xl font-bold tracking-wider text-[#F3D082]">GN</span>
+            </div>
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-gold">The Founder Behind NIRVANA</span>
+              <h2 class="font-serif-brand text-2xl sm:text-3xl font-bold text-forest mt-1">R Gopal Nayak</h2>
+              <p class="text-sm font-semibold text-slate-600 mt-0.5">Founder &amp; CEO, NIRVANA Exam Prep • Hyderabad, Telangana</p>
+            </div>
+          </div>
+
+          <blockquote class="my-6 pl-4 sm:pl-5 border-l-4 border-[#C49A45] bg-[#FAF7F0] py-3.5 pr-4 rounded-r-xl">
+            <p class="font-serif-brand text-base sm:text-lg italic text-[#102B22] leading-relaxed">
+              &ldquo;Your financial background or geographical location should never determine the quality of education you receive.&rdquo;
+            </p>
+          </blockquote>
+
+          <div class="space-y-5 text-sm sm:text-base text-slate-700 leading-relaxed">
+            <div>
+              <h3 class="text-base font-extrabold text-forest mb-1.5">Who I Am &amp; Why I Started NIRVANA</h3>
+              <p>
+                I am a competitive-exam aspirant who has personally experienced the everyday challenges of government exam preparation — scattered study materials, high coaching costs, noisy apps, and the gap between English reference content and how Telugu-speaking aspirants actually study. Instead of waiting for a better system, I decided to build a practical, calm alternative through <strong>NIRVANA</strong>.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base font-extrabold text-forest mb-1.5">What We Are Building Today</h3>
+              <p class="mb-2.5">
+                NIRVANA is an early-stage, aspirant-built Android platform focused on making structured, high-standard, and affordable preparation accessible regardless of background or location. Our current product focus includes:
+              </p>
+              <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
+                <li><strong>Previous Year Questions (PYQs)</strong> and exam-oriented <strong>MCQs</strong> with clear 4-option explanations.</li>
+                <li><strong>Daily Current Affairs</strong> curated from reliable national and state sources.</li>
+                <li><strong>Structured Study Materials</strong>, including chapter-wise notes with PYQ Maps, Daily Discover cards, and Monthly PDF Magazines.</li>
+                <li><strong>Multilingual learning</strong> in <strong>English, తెలుగు, and Tenglish</strong> so language never becomes a barrier to understanding concepts.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-base font-extrabold text-forest mb-1.5">Long-Term Vision</h3>
+              <p>
+                Looking ahead, our goal is to steadily develop NIRVANA into a comprehensive learning ecosystem for UPSC, State PSC, and other government examination aspirants across India — including expanding multilingual support to <strong>Hindi</strong> in future updates — guided by accuracy, consistency, and genuine utility.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frequently Asked Questions -->
+      <div id="faq" class="bg-cream border-t border-[#C49A45]/30 py-14">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+          <div class="text-center mb-8">
+            <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-gold">Quick Answers</span>
+            <h2 class="font-serif-brand text-2xl sm:text-3xl font-bold text-forest mt-2">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="bg-white rounded-xl border border-[#183F32]/15 p-5 group" open>
+              <summary class="font-bold text-forest cursor-pointer list-none flex items-center justify-between gap-4">
+                <span>Which competitive exams does NIRVANA cover?</span>
+                <span class="text-gold font-extrabold text-lg leading-none">+</span>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                NIRVANA currently supports 9 exam tracks: UPSC CSE, TGPSC Groups, APPSC Group 1 &amp; 2, SSC, RRB, TG Police, AP Police, Banking, and TET/DSC.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-xl border border-[#183F32]/15 p-5 group">
+              <summary class="font-bold text-forest cursor-pointer list-none flex items-center justify-between gap-4">
+                <span>Which languages are supported on NIRVANA?</span>
+                <span class="text-gold font-extrabold text-lg leading-none">+</span>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                NIRVANA currently offers <strong>English</strong>, <strong>తెలుగు</strong>, and <strong>Tenglish</strong> across Current Affairs, Daily Discover, Study Notes, and the Practice Arena, with <strong>Hindi</strong> planned for future expansion.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-xl border border-[#183F32]/15 p-5 group">
+              <summary class="font-bold text-forest cursor-pointer list-none flex items-center justify-between gap-4">
+                <span>What study features are included in the app?</span>
+                <span class="text-gold font-extrabold text-lg leading-none">+</span>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                You get Official Previous Year Questions (PYQs), exam-oriented MCQs with 4-option explanations, daily Current Affairs from reliable national and state sources, Daily Discover visual cards, structured Study Notes with PYQ Maps, and Monthly PDF Magazines — without ads or coaching watermarks.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-xl border border-[#183F32]/15 p-5 group">
+              <summary class="font-bold text-forest cursor-pointer list-none flex items-center justify-between gap-4">
+                <span>How can I access NIRVANA on Android?</span>
+                <span class="text-gold font-extrabold text-lg leading-none">+</span>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                NIRVANA (<code class="bg-slate-100 px-1.5 py-0.5 rounded text-xs">com.nirvana.examprep</code>) is currently in Google Play Early Access for Android. Tap the Google Play button above or contact <a href="mailto:nirvanaexamprep@gmail.com" class="text-forest underline font-semibold">nirvanaexamprep@gmail.com</a> if you need help joining.
+              </p>
+            </details>
           </div>
         </div>
       </div>
