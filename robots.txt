@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nirvana-examprep.vercel.app/sitemap.xml
