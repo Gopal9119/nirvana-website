@@ -74,6 +74,7 @@
     .lang-seg-active { background: #E8C46A !important; color: #0E2920 !important; font-weight: 800; }
     .opt-btn { transition: all 0.18s ease; }
   </style>
+<link rel="stylesheet" href="nirvana-polish.css" />
 </head>
 <body class="min-h-screen flex flex-col">
   <div id="nirvanaNotifBar" class="bg-[#0E2920] text-[#FAF7F0] border-b border-[#C49A45]/25 text-xs">
@@ -184,7 +185,7 @@
           <div class="text-[11px] font-extrabold tracking-[0.2em] uppercase text-[#C49A45]">Choose Your Track</div>
           <h2 class="font-display text-3xl font-semibold text-[#183F32] mt-1">Start a 10-question Official PYQ mini-mock</h2>
         </div>
-        <div class="text-xs text-[#4F615A]">All 42,000+ Official PYQs &amp; Full Mocks are available inside the Android app.</div>
+        <div class="text-xs text-[#4F615A]">All 43,000+ Official PYQs &amp; Full Mocks are available inside the Android app.</div>
       </div>
       <div id="examSelectorGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
@@ -267,7 +268,7 @@
             <div class="flex flex-wrap gap-3 pt-2">
               <button id="retryBtn" type="button" class="px-5 py-2.5 rounded-full bg-gradient-to-b from-[#E8C46A] to-[#C49A45] text-[#0E2920] text-xs font-extrabold shadow-gold hover:brightness-105">Retry This Exam</button>
               <button id="switchExamBtn" type="button" class="px-5 py-2.5 rounded-full border border-white/25 bg-white/5 text-[#FAF7F0] text-xs font-bold hover:bg-white/10">Choose Another Exam</button>
-              <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white text-[#183F32] text-xs font-extrabold hover:bg-[#FAF7F0]">Unlock 42,000+ PYQs in App →</a>
+              <a href="https://play.google.com/store/apps/details?id=com.nirvana.examprep" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white text-[#183F32] text-xs font-extrabold hover:bg-[#FAF7F0]">Unlock 43,000+ PYQs in App →</a>
             </div>
           </div>
           <div class="md:col-span-5 grid grid-cols-2 gap-3">
@@ -622,7 +623,7 @@
         })
         .catch(() => {
           if (!feedData) {
-            document.getElementById('statusBox').innerHTML = 'Official PYQ practice feed is being published now. Please refresh in a moment or practice all 42,000+ PYQs in the <a class="underline font-bold text-[#183F32]" href="https://play.google.com/store/apps/details?id=com.nirvana.examprep">NIRVANA Android app</a>.';
+            document.getElementById('statusBox').innerHTML = 'Official PYQ practice feed is being published now. Please refresh in a moment or practice all 43,000+ PYQs in the <a class="underline font-bold text-[#183F32]" href="https://play.google.com/store/apps/details?id=com.nirvana.examprep">NIRVANA Android app</a>.';
           }
         });
     })();
@@ -689,5 +690,6 @@
     })();
   </script>
 <script src="nirvana-exams.js"></script><script src="nirvana-bar.js"></script><script src="nirvana-exams-hub.js"></script><script src="nirvana-practice-hub.js"></script>
+<script src="nirvana-polish.js"></script>
 </body>
 </html>
