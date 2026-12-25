@@ -1,0 +1,4 @@
+Contact: mailto:nirvanaexamprep@gmail.com
+Canonical: https://nirvana-examprep.vercel.app/.well-known/security.txt
+Preferred-Languages: en, te
+Expires: 2027-12-31T23:59:59.000Z
